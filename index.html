@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="NAKII: tecnología, moda, hogar y mucho más. Encuentra tus favoritos en un solo lugar.">
+  <title>NAKII — Todo lo que buscas, en un solo lugar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Un mundo de cosas buenas, ahora a un clic <span>✦</span> Envíos a todo Colombia</div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-label="NAKII, ir al inicio">
+        <span class="brand-mark">N</span><span>NAKII<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#productos">Tienda</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#cuenta">Mi cuenta</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button cart-trigger" id="cartOpen" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-label">Carrito</span><span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> TU NUEVO LUGAR FAVORITO</span>
+        <h1>Encuentra eso<br>que te hace <em>feliz.</em></h1>
+        <p>Lo que necesitas, lo que te encanta y hasta eso que no sabías que buscabas. Todo, en un mismo lugar.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#productos">Explorar tienda <span>↗</span></a>
+          <a class="text-link" href="#categorias">Conoce las categorías <span>↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><span>J</span><span>M</span><span>A</span></div><p><strong>+2.400 personas</strong><br>ya compran en NAKII</p><span class="proof-stars">★★★★★</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Selección de productos NAKII">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-sun"></div>
+        <div class="hero-note note-top"><span class="note-icon">✦</span><span><strong>Todo en un lugar</strong><small>Así de fácil.</small></span></div>
+        <div class="hero-product hero-headphones"><img src="imagenes/audifonos.svg" alt="Audífonos inalámbricos color coral"></div>
+        <div class="hero-product hero-bag"><img src="imagenes/bolso.svg" alt="Bolso de estilo minimalista"></div>
+        <div class="hero-product hero-lamp"><img src="imagenes/lampara.svg" alt="Lámpara de mesa moderna"></div>
+        <div class="hero-note note-bottom"><span class="note-icon note-star">★</span><span><strong>Una compra feliz</strong><small>en cada pedido</small></span></div>
+        <span class="hero-scribble">elige bonito ✳</span>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Beneficios de comprar en NAKII">
+      <div class="benefits-inner container">
+        <div class="benefit"><span class="benefit-icon">↗</span><span><strong>Envíos nacionales</strong><small>A donde estés</small></span></div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><span class="benefit-icon">♡</span><span><strong>Compra con confianza</strong><small>Atención cercana</small></span></div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><span class="benefit-icon">✳</span><span><strong>Variedad que inspira</strong><small>Algo para cada quien</small></span></div>
+      </div>
+    </section>
+
+    <section class="section container categories-section" id="categorias">
+      <div class="section-heading">
+        <div><span class="eyebrow">UN MUNDO POR EXPLORAR</span><h2>¿Qué se te antoja <em>hoy?</em></h2></div>
+        <a class="text-link" href="#productos">Ver todo <span>↗</span></a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card category-tech" data-category="Tecnología">
+          <span class="category-art"><img src="imagenes/audifonos.svg" alt=""></span><span class="category-copy"><strong>Tecnología</strong><small>Para estar conectado</small><span class="category-arrow">↗</span></span>
+        </button>
+        <button class="category-card category-style" data-category="Moda">
+          <span class="category-art"><img src="imagenes/camiseta.svg" alt=""></span><span class="category-copy"><strong>Moda</strong><small>Tu estilo, tus reglas</small><span class="category-arrow">↗</span></span>
+        </button>
+        <button class="category-card category-home" data-category="Hogar">
+          <span class="category-art"><img src="imagenes/lampara.svg" alt=""></span><span class="category-copy"><strong>Hogar</strong><small>Detalles que abrazan</small><span class="category-arrow">↗</span></span>
+        </button>
+        <button class="category-card category-accessories" data-category="Accesorios">
+          <span class="category-art"><img src="imagenes/bolso.svg" alt=""></span><span class="category-copy"><strong>Accesorios</strong><small>Los toques finales</small><span class="category-arrow">↗</span></span>
+        </button>
+        <button class="category-card category-care" data-category="Bienestar">
+          <span class="category-art"><img src="imagenes/termo.svg" alt=""></span><span class="category-copy"><strong>Bienestar</strong><small>Un mimo para ti</small><span class="category-arrow">↗</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="container">
+        <div class="section-heading product-heading">
+          <div><span class="eyebrow">SELECCIONADOS PARA TI</span><h2>Hallazgos que <em>enamoran.</em></h2></div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+            <input id="productSearch" type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos">
+            <kbd>⌕</kbd>
+          </label>
+        </div>
+        <div class="filter-row" aria-label="Filtrar por categoría">
+          <button class="filter-chip active" data-filter="Todos">Todo</button>
+          <button class="filter-chip" data-filter="Tecnología">Tecnología</button>
+          <button class="filter-chip" data-filter="Moda">Moda</button>
+          <button class="filter-chip" data-filter="Hogar">Hogar</button>
+          <button class="filter-chip" data-filter="Accesorios">Accesorios</button>
+          <button class="filter-chip" data-filter="Bienestar">Bienestar</button>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No encontramos productos. Prueba con otra búsqueda. <button id="clearSearch">Limpiar búsqueda</button></p>
+      </div>
+    </section>
+
+    <section class="story-section" id="nosotros">
+      <div class="story-inner container">
+        <div class="story-art">
+          <div class="story-shape"></div><div class="story-stamp"><span>HECHO PARA</span><strong>vivir<br>bonito</strong><span>CON CARIÑO · NAKII</span></div>
+          <span class="story-sparkle sparkle-one">✳</span><span class="story-sparkle sparkle-two">✦</span>
+          <div class="story-mini-card"><span>♡</span><strong>Más de lo que buscas.</strong><small>Justo lo que te gusta.</small></div>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">HOLA, SOMOS NAKII</span>
+          <h2>Las cosas buenas<br>se encuentran <em>juntas.</em></h2>
+          <p>Creemos que comprar debe sentirse tan bien como encontrar justo lo que querías. Por eso reunimos en un solo espacio productos útiles, bonitos y especiales para tu día a día.</p>
+          <p>Somos una tienda multimarca hecha para descubrir sin complicaciones: explora, elige y disfruta. Así de sencillo. Así de NAKII.</p>
+          <a class="button button-outline" href="#cuenta">Conoce nuestra comunidad <span>↗</span></a>
+          <div class="story-signature">Con cariño, <strong>el equipo NAKII ♡</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section account-section container" id="cuenta">
+      <div class="section-heading account-heading">
+        <div><span class="eyebrow">TU ESPACIO NAKII</span><h2>Qué bueno tenerte <em>por aquí.</em></h2></div>
+        <p>Únete a la comunidad y guarda tus mejores hallazgos.</p>
+      </div>
+      <div class="account-grid">
+        <form class="account-card register-card" id="registerForm">
+          <div class="form-heading"><span class="form-icon">✳</span><div><h3>Crea tu cuenta</h3><p>Un primer paso a tus favoritos.</p></div></div>
+          <div class="form-row">
+            <label>Nombres<input type="text" name="nombres" placeholder="Tus nombres" autocomplete="given-name" required></label>
+            <label>Apellidos<input type="text" name="apellidos" placeholder="Tus apellidos" autocomplete="family-name" required></label>
+          </div>
+          <div class="form-row">
+            <label>Cédula<input type="text" name="cedula" placeholder="Número de identificación" inputmode="numeric" pattern="[0-9]{5,15}" title="Ingresa entre 5 y 15 números" required></label>
+            <label>Fecha de nacimiento<input type="date" name="nacimiento" autocomplete="bday" required></label>
+          </div>
+          <label>Correo electrónico<input type="email" name="correo" placeholder="hola@correo.com" autocomplete="email" required></label>
+          <label>Contraseña<input type="password" name="contrasena" placeholder="Mínimo 6 caracteres" autocomplete="new-password" minlength="6" required></label>
+          <button class="button button-dark form-submit" type="submit">Crear mi cuenta <span>↗</span></button>
+          <p class="form-feedback" id="registerFeedback" aria-live="polite"></p>
+          <small class="privacy-note">Demo académica: tus datos solo se usan en esta sesión.</small>
+        </form>
+        <form class="account-card login-card" id="loginForm">
+          <div class="login-decoration">hola<span>.</span></div>
+          <div class="form-heading"><span class="form-icon login-icon">♡</span><div><h3>Qué bueno verte</h3><p>Inicia sesión y sigue descubriendo.</p></div></div>
+          <label>Correo electrónico<input type="email" name="correo" placeholder="hola@correo.com" autocomplete="email" required></label>
+          <label>Contraseña<input type="password" name="contrasena" placeholder="Tu contraseña" autocomplete="current-password" required></label>
+          <button class="button button-coral form-submit" type="submit">Iniciar sesión <span>↗</span></button>
+          <p class="form-feedback" id="loginFeedback" aria-live="polite"></p>
+          <div class="login-foot"><span>¿Aún no tienes cuenta?</span><a href="#registerForm">Regístrate gratis</a></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="checkout-section container" id="checkoutSection" aria-labelledby="checkoutTitle" hidden>
+      <button class="text-link checkout-back" id="checkoutBack" type="button"><span>←</span> Volver al carrito</button>
+      <div class="section-heading checkout-heading">
+        <div><span class="eyebrow">UN PEDIDO HECHO CON CARIÑO</span><h2 id="checkoutTitle" tabindex="-1">Finaliza tu <em>compra.</em></h2></div>
+        <p>Revisa tus productos y completa los datos de entrega.</p>
+      </div>
+      <div class="checkout-layout" id="checkoutLayout">
+        <aside class="checkout-summary-card" aria-labelledby="checkoutSummaryTitle">
+          <div class="checkout-card-heading">
+            <div><span class="eyebrow">TU SELECCIÓN</span><h3 id="checkoutSummaryTitle">Resumen del pedido</h3></div>
+            <span class="checkout-summary-count" id="checkoutItemCount"></span>
+          </div>
+          <div class="checkout-items" id="checkoutItems"></div>
+          <div class="checkout-total"><span>Total de la compra</span><strong id="checkoutTotal">$0</strong></div>
+          <p class="checkout-shipping-note">✳ Envío coordinado después de confirmar. Sin cobros en esta simulación.</p>
+        </aside>
+
+        <form class="checkout-form" id="checkoutForm">
+          <section class="checkout-form-card" aria-labelledby="buyerDetailsTitle">
+            <div class="checkout-card-heading"><div><span class="eyebrow">¿A QUIÉN ENTREGAMOS?</span><h3 id="buyerDetailsTitle">Datos del comprador</h3></div><span class="checkout-step">01</span></div>
+            <div class="checkout-fields">
+              <label>Nombres<input type="text" name="nombres" autocomplete="given-name" placeholder="Tus nombres" required></label>
+              <label>Apellidos<input type="text" name="apellidos" autocomplete="family-name" placeholder="Tus apellidos" required></label>
+              <label>Correo electrónico<input type="email" name="correo" autocomplete="email" placeholder="hola@correo.com" required></label>
+              <label>Teléfono<input type="tel" name="telefono" autocomplete="tel" inputmode="tel" pattern="[0-9+() -]{7,16}" title="Ingresa un teléfono válido de 7 a 16 caracteres" placeholder="+57 300 000 0000" required></label>
+              <label>Ciudad<input type="text" name="ciudad" autocomplete="address-level2" placeholder="Tu ciudad" required></label>
+              <label>Barrio<input type="text" name="barrio" placeholder="Tu barrio" required></label>
+              <label class="checkout-address">Dirección de entrega<input type="text" name="direccion" autocomplete="street-address" placeholder="Calle, carrera, número y detalles" required></label>
+            </div>
+          </section>
+
+          <section class="checkout-form-card" aria-labelledby="paymentMethodTitle">
+            <div class="checkout-card-heading"><div><span class="eyebrow">TÚ ELIGES</span><h3 id="paymentMethodTitle">Método de pago</h3></div><span class="checkout-step">02</span></div>
+            <div class="payment-options">
+              <label class="payment-option"><input type="radio" name="metodoPago" value="contra-entrega" checked><span><strong>Pago contra entrega</strong><small>Pagas al recibir tu pedido.</small></span><span class="payment-option-icon">↗</span></label>
+              <label class="payment-option"><input type="radio" name="metodoPago" value="transferencia"><span><strong>Transferencia bancaria</strong><small>Opción demostrativa, sin transacción.</small></span><span class="payment-option-icon">⇄</span></label>
+              <label class="payment-option"><input type="radio" name="metodoPago" value="tarjeta"><span><strong>Tarjeta (demo)</strong><small>Solo campos ficticios de prueba.</small></span><span class="payment-option-icon">▭</span></label>
+            </div>
+            <div class="demo-card-fields" id="demoCardFields" hidden>
+              <p>Simulación académica: usa únicamente los datos de ejemplo indicados. No ingreses información bancaria real; no se realiza ningún cobro.</p>
+              <div class="checkout-fields">
+                <label class="checkout-address">Titular ficticio<input type="text" name="titularDemo" placeholder="NOMBRE DE PRUEBA" autocomplete="off"></label>
+                <label class="checkout-address">Número de tarjeta de prueba<input type="text" name="numeroDemo" inputmode="text" placeholder="NAKII-DEMO-0000" pattern="NAKII-DEMO-[0-9]{4}" title="Usa el número de ejemplo NAKII-DEMO-0000" autocomplete="off"></label>
+                <label>Vencimiento de prueba<input type="text" name="vencimientoDemo" placeholder="MM/AA" pattern="(0[1-9]|1[0-2])/[0-9]{2}" title="Formato de ejemplo: 12/30" autocomplete="off"></label>
+                <label>Código de prueba<input type="text" name="codigoDemo" placeholder="DEMO" pattern="DEMO" title="Usa el código de ejemplo DEMO" autocomplete="off"></label>
+              </div>
+            </div>
+            <button class="button button-dark checkout-confirm-button" type="submit">Confirmar pedido <span>↗</span></button>
+            <p class="checkout-demo-note">Esta tienda es una demostración académica. No hay pagos, bancos ni almacenamiento de datos.</p>
+          </section>
+        </form>
+      </div>
+
+      <section class="order-confirmation" id="orderConfirmation" aria-labelledby="confirmationTitle" hidden>
+        <span class="confirmation-icon" aria-hidden="true">✓</span>
+        <span class="eyebrow">PEDIDO REGISTRADO EN ESTA DEMO</span>
+        <h2 id="confirmationTitle" tabindex="-1">¡Tu compra fue <em>exitosa!</em></h2>
+        <p class="confirmation-intro" id="confirmationMessage"></p>
+        <div class="confirmation-order-number"><span>Número de pedido ficticio</span><strong id="confirmationOrderNumber"></strong></div>
+        <div class="confirmation-details">
+          <div><h3>Resumen de tu compra</h3><div id="confirmationItems"></div><div class="checkout-total"><span>Total</span><strong id="confirmationTotal"></strong></div></div>
+          <div><h3>Datos de entrega</h3><p id="confirmationDelivery"></p><p id="confirmationContact"></p><p class="confirmation-payment" id="confirmationPayment"></p></div>
+        </div>
+        <p class="checkout-demo-note">No se realizó ningún pago ni se guardaron tus datos personales.</p>
+        <button class="button button-dark" id="continueAfterOrder" type="button">Seguir explorando <span>↗</span></button>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main container">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#inicio"><span class="brand-mark">N</span><span>NAKII<span class="brand-dot">.</span></span></a>
+        <p>Un mundo de cosas buenas,<br>en un solo lugar.</p>
+        <span class="footer-heart">Compra con calma. Elige con cariño. ♡</span>
+      </div>
+      <div class="footer-column"><strong>Explora</strong><a href="#categorias">Categorías</a><a href="#productos">Nuestros productos</a><a href="#nosotros">Nuestra historia</a></div>
+      <div class="footer-column"><strong>Te ayudamos</strong><a href="#cuenta">Mi cuenta</a><a href="#productos">Preguntas frecuentes</a><a href="mailto:hola@nakii.com">Contáctanos</a></div>
+      <div class="footer-newsletter"><strong>Una nota bonita de vez en cuando</strong><p>Novedades, favoritos y un poquito de inspiración.</p><form id="newsletterForm"><label class="sr-only" for="newsletterEmail">Tu correo electrónico</label><input id="newsletterEmail" type="email" placeholder="Tu correo electrónico" required><button aria-label="Suscribirme">↗</button></form><span id="newsletterFeedback" aria-live="polite"></span></div>
+    </div>
+    <div class="footer-bottom container"><span>© 2026 NAKII. Hecho con cariño en Colombia.</span><span>Privacidad &nbsp;·&nbsp; Términos &nbsp;·&nbsp; <a href="#inicio">Volver arriba ↑</a></span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">TUS FAVORITOS, JUNTOS</span><h2 id="cartTitle">Tu carrito <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose" aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><strong>Tu carrito está esperando</strong><p>Encuentra algo que te encante y guárdalo aquí.</p><button class="button button-dark" id="continueShopping">Explorar productos <span>↗</span></button></div>
+    <div class="cart-summary" id="cartSummary">
+      <div class="shipping-note"><span>✳</span> Los envíos se coordinan al confirmar tu pedido.</div>
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div>
+      <small>Impuestos incluidos. Envío calculado al finalizar.</small>
+      <button class="button button-dark checkout-button" id="checkoutButton">Finalizar compra <span>↗</span></button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="close-button dialog-close" id="dialogClose" aria-label="Cerrar detalles">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+</body>
+</html>
